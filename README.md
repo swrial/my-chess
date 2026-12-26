@@ -1,2 +1,0 @@
-# my-chess
-chess site
